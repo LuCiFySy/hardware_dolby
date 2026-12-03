@@ -52,9 +52,6 @@ PRODUCT_VENDOR_PROPERTIES += \
     vendor.audio.dolby.ds2.enabled=false \
     vendor.audio.dolby.ds2.hardbypass=false
 
-# LunarisDolby
-PRODUCT_PACKAGES += \
-    LunarisDolby
 
 # Init
 PRODUCT_PACKAGES += \
